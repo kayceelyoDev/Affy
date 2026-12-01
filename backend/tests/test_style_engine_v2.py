@@ -198,3 +198,32 @@ def test_layout_text_avoids_title_subtitle_collision_and_tightens_gap(tmp_path: 
     short_sub_top = laid_short[1]["lines"][0]["y"]
     gap = short_sub_top - short_title_bottom
     assert 12 <= gap <= 48, f"Expected tight spacing after 1-line title, got gap={gap}"
+
+
+def test_compile_text_filters_uses_constant_fontsize_across_all_16_styles(tmp_path: Path):
+    """Ensure drawtext emits constant integer fontsize values (prevents HarfBuzz/FFmpeg 6.1+ SIGSEGV)."""
+    import re
+    from backend.app.services.render.compiler import compile_text_filters
+
+    repo = StyleRepository(
+        builtin_dir=Path("styles/builtin"),
+        user_dir=tmp_path / "user_styles",
+        defaults_dir=Path("styles/defaults"),
+    )
+    for sid in EXPECTED_16_STYLES:
+        spec = repo.get(sid)
+        filt = compile_text_filters(
+            spec=spec,
+            title="TEST PRODUCT TITLE",
+            subtitle="CLEAN SUBTITLE",
+            workdir=tmp_path,
+            clip_caption="CLIP CAPTION",
+            total_duration=12.0,
+            product="TEST PRODUCT TITLE",
+            category="Tech",
+            price="199",
+        )
+        matches = re.findall(r"fontsize=([^:]+)", filt)
+        assert matches, f"No drawtext fontsize found for style {sid}"
+        for val in matches:
+            assert val.isdigit() and int(val) > 0, f"Style {sid} emitted non-constant fontsize={val!r}"

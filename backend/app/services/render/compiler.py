@@ -334,8 +334,9 @@ def compile_text_filters(
             alpha_expr = f":alpha='min(max(0,(t-{st:.2f})/0.28),1)'"
         elif anim == "pop":
             alpha_expr = f":alpha='min(max(0,(t-{st:.2f})/0.12),1)'"
-            base_sz = layer["font_size"]
-            size_val = f"'{base_sz}*(if(lt(t-{st:.2f},0.18),0.72+0.28*((t-{st:.2f})/0.18),1))'"
+            # Note: FFmpeg drawtext evaluates fontsize at filter init (t=NaN in HarfBuzz/6.1+ causes SIGSEGV);
+            # animate entrance with opacity + vertical spring instead of time-varying fontsize.
+            y_anim_offset = f"+if(lt(t-{st:.2f},0.16),24*(1-(t-{st:.2f})/0.16),0)"
         elif anim == "slide_up":
             alpha_expr = f":alpha='min(max(0,(t-{st:.2f})/0.22),1)'"
             y_anim_offset = f"+if(lt(t-{st:.2f},0.25),36*(1-(t-{st:.2f})/0.25),0)"
