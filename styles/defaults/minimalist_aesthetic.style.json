@@ -1,0 +1,154 @@
+{
+  "id": "minimalist_aesthetic",
+  "name": "Minimalist Aesthetic",
+  "version": "2.0",
+  "description": "Soft studio editorial aesthetic with serif headlines, delicate film grain, and fades.",
+  "meta": {
+    "niche": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "minimalist",
+      "luxury",
+      "editorial"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 19,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 7,
+    "target_seg": 2.5,
+    "min_duration": 11.0,
+    "max_duration": 22.0,
+    "crop_mode": "cover",
+    "order": "longest_first",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "fixed",
+    "fixed_duration": 2.5,
+    "beats_per_cut": 4,
+    "pattern": [],
+    "hook_hold_sec": 2.5,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "fade",
+        "duration": 0.3,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/DMSerifDisplay-Regular.ttf",
+      "color": "0xFAF8F5",
+      "stroke_color": "black@0.25",
+      "stroke_width": 1,
+      "x": "center",
+      "position_y": 290,
+      "max_size": 78,
+      "min_size": 40,
+      "width_ratio": 0.78,
+      "align": "center",
+      "case": "title",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.45",
+      "shadow_x": 2,
+      "shadow_y": 3,
+      "start": 0.0,
+      "end": 4.5,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-Medium.ttf",
+      "color": "0xF1F5F9",
+      "stroke_color": "black@0.25",
+      "stroke_width": 1,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 36,
+      "min_size": 26,
+      "width_ratio": 0.75,
+      "align": "center",
+      "case": "lower",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 1.0,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "slow_zoom",
+    "intensity": 0.75,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.02,
+    "saturation": 0.96,
+    "brightness": 0.02,
+    "gamma": 1.04,
+    "sharpness": 0.4,
+    "vignette": false,
+    "grain": 4.0,
+    "warmth": 0.08,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.5,
+    "fade_out_sec": 1.5,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

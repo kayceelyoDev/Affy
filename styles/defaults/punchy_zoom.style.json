@@ -1,0 +1,153 @@
+{
+  "id": "punchy_zoom",
+  "name": "Punchy Zoom",
+  "version": "2.0",
+  "description": "Beat-locked rapid-fire montage with kinetic zoom hits built for viral product hooks.",
+  "meta": {
+    "niche": [
+      "universal"
+    ],
+    "tags": [
+      "viral",
+      "fast",
+      "beat-sync"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 4,
+    "max_count": 14,
+    "target_seg": 1.0,
+    "min_duration": 10.0,
+    "max_duration": 18.0,
+    "crop_mode": "cover",
+    "order": "random",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 1.0,
+    "beats_per_cut": 1,
+    "pattern": [],
+    "hook_hold_sec": 1.5,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "baked",
+    "transitions": [
+      {
+        "type": "snap_zoom",
+        "duration": 0.14,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/BebasNeue-Regular.ttf",
+      "color": "0xFFFFFF",
+      "stroke_color": "0x000000",
+      "stroke_width": 6,
+      "x": "center",
+      "position_y": 230,
+      "max_size": 120,
+      "min_size": 56,
+      "width_ratio": 0.84,
+      "align": "center",
+      "case": "upper",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "pop",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 3.0,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "cta",
+      "text": "{cta}",
+      "font_file": "fonts/Montserrat-Black.ttf",
+      "color": "0x111827",
+      "stroke_color": "black@0.0",
+      "stroke_width": 0,
+      "x": "center",
+      "position_y": 1420,
+      "max_size": 44,
+      "min_size": 28,
+      "width_ratio": 0.78,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#FACC15@0.95",
+      "box_border_w": 16,
+      "animation": "slide_up",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 1.0,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "shake_hit",
+    "intensity": 1.05,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.1,
+    "saturation": 1.18,
+    "brightness": 0.02,
+    "gamma": 1.0,
+    "sharpness": 0.8,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.0,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -13.0,
+    "fade_out_sec": 0.9,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

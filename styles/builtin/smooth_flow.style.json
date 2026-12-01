@@ -1,0 +1,160 @@
+{
+  "id": "smooth_flow",
+  "name": "Smooth Flow",
+  "version": "2.0",
+  "description": "Warm editorial flow with dissolves, gentle floating drift, and unhurried storytelling.",
+  "meta": {
+    "niche": [
+      "lifestyle",
+      "home"
+    ],
+    "tags": [
+      "aesthetic",
+      "warm",
+      "storytelling"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 7,
+    "target_seg": 2.6,
+    "min_duration": 12.0,
+    "max_duration": 24.0,
+    "crop_mode": "cover",
+    "order": "longest_first",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 2.6,
+    "beats_per_cut": 4,
+    "pattern": [],
+    "hook_hold_sec": 2.6,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "dissolve",
+        "duration": 0.3,
+        "weight": 2.0
+      },
+      {
+        "type": "fade",
+        "duration": 0.25,
+        "weight": 1.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/DMSerifDisplay-Regular.ttf",
+      "color": "0xFFFBEB",
+      "stroke_color": "black@0.4",
+      "stroke_width": 2,
+      "x": "center",
+      "position_y": 270,
+      "max_size": 84,
+      "min_size": 44,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "title",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 4.2,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-Medium.ttf",
+      "color": "0xF8FAFC",
+      "stroke_color": "black@0.5",
+      "stroke_width": 2,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 40,
+      "min_size": 28,
+      "width_ratio": 0.78,
+      "align": "center",
+      "case": "none",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.8,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "float_drift",
+    "intensity": 0.9,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.03,
+    "saturation": 1.09,
+    "brightness": 0.02,
+    "gamma": 1.02,
+    "sharpness": 0.45,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.14,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.5,
+    "fade_out_sec": 1.5,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": false,
+    "auto_sync_beat": true
+  }
+}

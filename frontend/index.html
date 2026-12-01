@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Primary SEO & Production Meta -->
+    <title>Autopilot — AI TikTok Creator & Affiliate Studio</title>
+    <meta
+      name="description"
+      content="Minimalist AI TikTok creator workspace for autonomous video editing, CapCut-style beat sync templates, affiliate revenue analytics, and scheduled Buffer publishing."
+    />
+    <meta
+      name="keywords"
+      content="TikTok Affiliate, Creator Studio, AI Video Editor, FFmpeg Auto-Edit, Beat Sync, Content Planner, Buffer Scheduler, Revenue Analytics"
+    />
+    <meta name="author" content="Autopilot Studio" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Adaptive Theme Color for Mobile & Desktop Browsers -->
+    <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)" />
+
+    <!-- Apple Web App & Mobile Chrome -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Autopilot" />
+
+    <!-- Mascot Favicon & PWA Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Autopilot Studio" />
+    <meta property="og:title" content="Autopilot — AI TikTok Creator & Affiliate Studio" />
+    <meta
+      property="og:description"
+      content="Autonomous TikTok affiliate studio with beat-synced FFmpeg video editing, strategic slot planning, and analytics."
+    />
+    <meta property="og:image" content="/favicon.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Autopilot — AI TikTok Creator & Affiliate Studio" />
+    <meta
+      name="twitter:description"
+      content="Autonomous TikTok affiliate studio with beat-synced FFmpeg video editing, strategic slot planning, and analytics."
+    />
+    <meta name="twitter:image" content="/favicon.svg" />
+
+    <!-- Prevent Theme Flash (Default to clean Apple/Notion Light theme like Image 2) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('autopilot_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.ts').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>

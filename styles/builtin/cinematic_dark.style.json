@@ -1,0 +1,155 @@
+{
+  "id": "cinematic_dark",
+  "name": "Cinematic Dark",
+  "version": "2.0",
+  "description": "Deep moody film grade with subtle vignette, 35mm grain, gold serif typography, and Ken Burns motion.",
+  "meta": {
+    "niche": [
+      "tech",
+      "premium"
+    ],
+    "tags": [
+      "cinematic",
+      "moody",
+      "premium"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 19,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 8,
+    "target_seg": 2.4,
+    "min_duration": 12.0,
+    "max_duration": 24.0,
+    "crop_mode": "cover",
+    "order": "longest_first",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 2.4,
+    "beats_per_cut": 4,
+    "pattern": [],
+    "hook_hold_sec": 2.5,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "fade",
+        "duration": 0.28,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/DMSerifDisplay-Regular.ttf",
+      "color": "0xFDE68A",
+      "stroke_color": "black@0.85",
+      "stroke_width": 3,
+      "x": "center",
+      "position_y": 260,
+      "max_size": 88,
+      "min_size": 44,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "title",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 4.2,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-Medium.ttf",
+      "color": "0xE2E8F0",
+      "stroke_color": "black@0.75",
+      "stroke_width": 2,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 38,
+      "min_size": 26,
+      "width_ratio": 0.78,
+      "align": "center",
+      "case": "upper",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.9,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "ken_burns",
+    "intensity": 0.95,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.15,
+    "saturation": 0.95,
+    "brightness": -0.02,
+    "gamma": 0.94,
+    "sharpness": 0.7,
+    "vignette": true,
+    "grain": 5.5,
+    "warmth": -0.1,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "fade_out_sec": 1.6,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": false,
+    "auto_sync_beat": true
+  }
+}

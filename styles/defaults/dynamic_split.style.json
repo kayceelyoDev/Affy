@@ -1,0 +1,153 @@
+{
+  "id": "dynamic_split",
+  "name": "Dynamic Split",
+  "version": "2.0",
+  "description": "True dual-angle stacked 1080x1920 comparison showing two product views simultaneously.",
+  "meta": {
+    "niche": [
+      "universal"
+    ],
+    "tags": [
+      "split-screen",
+      "comparison",
+      "dual"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "split_v",
+    "safe_zone": "tiktok",
+    "split_gap": 10,
+    "split_bg_color": "#0F172A"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 10,
+    "target_seg": 1.7,
+    "min_duration": 10.0,
+    "max_duration": 20.0,
+    "crop_mode": "cover",
+    "order": "random",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 1.7,
+    "beats_per_cut": 2,
+    "pattern": [],
+    "hook_hold_sec": 1.8,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "slideup",
+        "duration": 0.2,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/Montserrat-ExtraBold.ttf",
+      "color": "0xFFFFFF",
+      "stroke_color": "0x000000",
+      "stroke_width": 5,
+      "x": "center",
+      "position_y": 210,
+      "max_size": 84,
+      "min_size": 42,
+      "width_ratio": 0.82,
+      "align": "center",
+      "case": "upper",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "pop",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 4.5,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "cta",
+      "text": "{cta}",
+      "font_file": "fonts/Poppins-Bold.ttf",
+      "color": "0x111827",
+      "stroke_color": "black@0.0",
+      "stroke_width": 0,
+      "x": "center",
+      "position_y": 935,
+      "max_size": 42,
+      "min_size": 28,
+      "width_ratio": 0.76,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#FACC15@0.96",
+      "box_border_w": 14,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "slow_zoom",
+    "intensity": 0.75,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.09,
+    "saturation": 1.15,
+    "brightness": 0.02,
+    "gamma": 1.0,
+    "sharpness": 0.75,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.02,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "fade_out_sec": 1.2,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

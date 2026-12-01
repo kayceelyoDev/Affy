@@ -1,0 +1,154 @@
+{
+  "id": "unboxing_pov",
+  "name": "Unboxing POV",
+  "version": "2.0",
+  "description": "Authentic UGC creator diary feel with clean white rounded pill subtitle and natural warm lighting.",
+  "meta": {
+    "niche": [
+      "ugc",
+      "universal"
+    ],
+    "tags": [
+      "unboxing",
+      "ugc",
+      "pov"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 8,
+    "target_seg": 2.2,
+    "min_duration": 12.0,
+    "max_duration": 24.0,
+    "crop_mode": "cover",
+    "order": "chronological",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "fixed",
+    "fixed_duration": 2.2,
+    "beats_per_cut": 3,
+    "pattern": [],
+    "hook_hold_sec": 2.4,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "dissolve",
+        "duration": 0.22,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "POV: Worth it ba ang {product}?",
+      "font_file": "fonts/Inter-Bold.ttf",
+      "color": "0x0F172A",
+      "stroke_color": "black@0.0",
+      "stroke_width": 0,
+      "x": "center",
+      "position_y": 290,
+      "max_size": 52,
+      "min_size": 32,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "none",
+      "box": true,
+      "box_color": "#FFFFFF@0.94",
+      "box_border_w": 16,
+      "animation": "fade_in",
+      "shadow_color": "black@0.2",
+      "shadow_x": 0,
+      "shadow_y": 2,
+      "start": 0.0,
+      "end": 4.2,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-SemiBold.ttf",
+      "color": "0xFFFFFF",
+      "stroke_color": "black@0.7",
+      "stroke_width": 3,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 44,
+      "min_size": 28,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "none",
+      "box": true,
+      "box_color": "black@0.60",
+      "box_border_w": 14,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 2.0,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [],
+  "motion": {
+    "type": "continuous_drift",
+    "intensity": 0.85,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.05,
+    "saturation": 1.1,
+    "brightness": 0.03,
+    "gamma": 1.0,
+    "sharpness": 0.55,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.12,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "fade_out_sec": 1.2,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

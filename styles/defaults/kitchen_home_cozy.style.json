@@ -1,0 +1,168 @@
+{
+  "id": "kitchen_home_cozy",
+  "name": "Home & Kitchen Cozy",
+  "version": "2.0",
+  "description": "Sunlit warm home-finds palette with soft floating camera motion and cozy limited-stock badge.",
+  "meta": {
+    "niche": [
+      "home",
+      "kitchen"
+    ],
+    "tags": [
+      "home",
+      "kitchen",
+      "cozy"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 9,
+    "target_seg": 2.2,
+    "min_duration": 11.0,
+    "max_duration": 22.0,
+    "crop_mode": "cover",
+    "order": "random",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 2.2,
+    "beats_per_cut": 3,
+    "pattern": [],
+    "hook_hold_sec": 2.3,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "dissolve",
+        "duration": 0.25,
+        "weight": 2.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/DMSerifDisplay-Regular.ttf",
+      "color": "0xFFFBEB",
+      "stroke_color": "0x451A03",
+      "stroke_width": 3,
+      "x": "center",
+      "position_y": 250,
+      "max_size": 86,
+      "min_size": 44,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "title",
+      "box": false,
+      "box_color": "black@0.55",
+      "box_border_w": 12,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 4.0,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-SemiBold.ttf",
+      "color": "0x78350F",
+      "stroke_color": "black@0.0",
+      "stroke_width": 0,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 42,
+      "min_size": 28,
+      "width_ratio": 0.78,
+      "align": "center",
+      "case": "none",
+      "box": true,
+      "box_color": "#FEF3C7@0.94",
+      "box_border_w": 16,
+      "animation": "slide_up",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.8,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [
+    {
+      "id": "gfx_limited",
+      "name": "Limited Stock",
+      "asset_path": "builtin:limited_pill",
+      "x": 750,
+      "y": 160,
+      "width": 250,
+      "opacity": 0.94,
+      "start_time": 0.5,
+      "end_time": 20.0,
+      "animation": "fade_in",
+      "visible": true
+    }
+  ],
+  "motion": {
+    "type": "float_drift",
+    "intensity": 0.85,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.05,
+    "saturation": 1.14,
+    "brightness": 0.03,
+    "gamma": 1.02,
+    "sharpness": 0.55,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.22,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "fade_out_sec": 1.4,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

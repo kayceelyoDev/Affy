@@ -1,0 +1,178 @@
+{
+  "id": "flash_sale",
+  "name": "Flash Sale",
+  "version": "2.0",
+  "description": "High-urgency promo cut with red flash badges, quick pattern cuts, and checkout urgency.",
+  "meta": {
+    "niche": [
+      "promo",
+      "universal"
+    ],
+    "tags": [
+      "sale",
+      "urgent",
+      "discount"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 4,
+    "max_count": 12,
+    "target_seg": 1.1,
+    "min_duration": 10.0,
+    "max_duration": 18.0,
+    "crop_mode": "cover",
+    "order": "random",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "pattern",
+    "fixed_duration": 1.1,
+    "beats_per_cut": 1,
+    "pattern": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "hook_hold_sec": 1.4,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "fade",
+        "duration": 0.14,
+        "weight": 2.0
+      },
+      {
+        "type": "wipeleft",
+        "duration": 0.14,
+        "weight": 1.5
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/Anton-Regular.ttf",
+      "color": "0xFFFFFF",
+      "stroke_color": "0x991B1B",
+      "stroke_width": 6,
+      "x": "center",
+      "position_y": 240,
+      "max_size": 102,
+      "min_size": 48,
+      "width_ratio": 0.82,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#DC2626@0.92",
+      "box_border_w": 16,
+      "animation": "pop",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 3.5,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "cta",
+      "text": "HABOL NA! {cta}",
+      "font_file": "fonts/Poppins-Bold.ttf",
+      "color": "0x111827",
+      "stroke_color": "black@0.0",
+      "stroke_width": 0,
+      "x": "center",
+      "position_y": 1410,
+      "max_size": 44,
+      "min_size": 30,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#FACC15@0.96",
+      "box_border_w": 16,
+      "animation": "pulse",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.8,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [
+    {
+      "id": "gfx_flash",
+      "name": "Flash Badge",
+      "asset_path": "builtin:flash_badge",
+      "x": 790,
+      "y": 160,
+      "width": 210,
+      "opacity": 0.96,
+      "start_time": 0.0,
+      "end_time": 20.0,
+      "animation": "pop",
+      "visible": true
+    }
+  ],
+  "motion": {
+    "type": "zoom_punch",
+    "intensity": 1.2,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.14,
+    "saturation": 1.25,
+    "brightness": 0.03,
+    "gamma": 1.0,
+    "sharpness": 0.9,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": 0.05,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -13.0,
+    "fade_out_sec": 0.8,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": true
+  }
+}

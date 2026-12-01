@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#E5E7EB" stroke-width="2"/>
+  <!-- Ground shadow -->
+  <ellipse cx="32" cy="51.5" rx="13" ry="2.2" fill="#111827"/>
+  <!-- Owl mascot body in crisp monoline ink style -->
+  <path d="M21 24C21 17.8 25.9 13.5 32 13.5C38.1 13.5 43 17.8 43 24V38.5C43 44.5 38.2 49 32 49C25.8 49 21 44.5 21 38.5V24Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ear tufts -->
+  <path d="M22.5 19.5L19.5 14.5L25.5 16" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41.5 19.5L44.5 14.5L38.5 16" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wings -->
+  <path d="M21 29.5C17.2 31.5 16.5 37.5 20.5 41" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 29.5C46.8 31.5 47.5 37.5 43.5 41" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Happy closed eyes (Image 3 style) -->
+  <path d="M25.5 24.5C26 26.3 28.5 26.3 29 24.5" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M35 24.5C35.5 26.3 38 26.3 38.5 24.5" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Cute beak -->
+  <path d="M30.2 27.5L32 30.2L33.8 27.5Z" fill="#111827" stroke="#111827" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Belly feathers -->
+  <path d="M27 36.5C27 33.8 29.2 32 32 32C34.8 32 37 33.8 37 36.5" stroke="#111827" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
+  <path d="M29 38.5C29.5 39.5 30.5 39.5 31 38.5" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+  <path d="M33 38.5C33.5 39.5 34.5 39.5 35 38.5" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+  <!-- Feet -->
+  <path d="M27.5 48.5V50.8M36.5 48.5V50.8" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

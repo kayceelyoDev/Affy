@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAF9F5;
+  --surface: #FDFCF9;
+  --raised: #FFFFFF;
+  --hero-band: #F4F3EC;
+  --well: #F1EFE6;
+  --border: rgba(20, 20, 22, 0.08);
+  --text-primary: #141416;
+  --text-secondary: #52525B;
+  --text-tertiary: #71717A;
+  --focus-ring: #0EA5E9;
+  --btn-bg: #141416;
+  --btn-text: #FAF9F5;
+  --accent: #0EA5E9;
+}
+
+.dark {
+  --bg: #0A0A0E;
+  --surface: #111117;
+  --raised: #17171F;
+  --hero-band: #1B1B25;
+  --well: #21212B;
+  --border: rgba(255, 255, 255, 0.11);
+  --text-primary: #F4F4F5;
+  --text-secondary: #B4B4BD;
+  --text-tertiary: #8A8A96;
+  --focus-ring: #38BDF8;
+  --btn-bg: #F4F3EC;
+  --btn-text: #111115;
+  --accent: #38BDF8;
+}
+
+html,
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Tabular numerals for crisp metrics & financial tables */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dense Notion-inspired table typography */
+.table-dense th,
+.table-dense td {
+  font-size: 13px;
+  padding: 10px 14px;
+}
+
+/* Hairline borders */
+.hairline-border {
+  border: 1px solid var(--border);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--border);
+}
+
+.hairline-t {
+  border-top: 1px solid var(--border);
+}
+
+.hairline-r {
+  border-right: 1px solid var(--border);
+}
+
+.hairline-l {
+  border-left: 1px solid var(--border);
+}
+
+/* Apple frosted translucent chrome */
+.glass-chrome {
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.38);
+}
+
+/* Controls focus ring */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Motion transition standard */
+.transition-standard {
+  transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Clean horizontal scroll rails (section sub-nav & pill bars) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle section divider rule */
+.saas-section-divider {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

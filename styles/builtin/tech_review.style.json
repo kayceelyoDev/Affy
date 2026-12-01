@@ -1,0 +1,174 @@
+{
+  "id": "tech_review",
+  "name": "Tech Review",
+  "version": "2.0",
+  "description": "Ultra-crisp gadget spotlight with macro focus sweeps, cyan accent pill, and verified creator badge.",
+  "meta": {
+    "niche": [
+      "tech",
+      "electronics"
+    ],
+    "tags": [
+      "gadget",
+      "sharp",
+      "review"
+    ],
+    "author": "system",
+    "preview_text": "",
+    "auto_rotate": true,
+    "favorite": false
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 19,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p"
+  },
+  "layout": {
+    "type": "full",
+    "safe_zone": "tiktok",
+    "split_gap": 8,
+    "split_bg_color": "#000000"
+  },
+  "clip_rules": {
+    "min_count": 3,
+    "max_count": 10,
+    "target_seg": 1.8,
+    "min_duration": 10.0,
+    "max_duration": 22.0,
+    "crop_mode": "cover",
+    "order": "random",
+    "hook_clip": "first",
+    "max_reuse": 2
+  },
+  "cut_logic": {
+    "mode": "beat_synced",
+    "fixed_duration": 1.8,
+    "beats_per_cut": 2,
+    "pattern": [],
+    "hook_hold_sec": 2.0,
+    "end_hold_sec": null
+  },
+  "transitions": {
+    "enabled": true,
+    "mode": "xfade",
+    "transitions": [
+      {
+        "type": "wipeleft",
+        "duration": 0.22,
+        "weight": 2.0
+      },
+      {
+        "type": "slideleft",
+        "duration": 0.2,
+        "weight": 1.0
+      }
+    ]
+  },
+  "text_layers": [
+    {
+      "id": null,
+      "name": "title",
+      "text": "{title}",
+      "font_file": "fonts/Oswald-Bold.ttf",
+      "color": "0xFFFFFF",
+      "stroke_color": "0x0F172A",
+      "stroke_width": 5,
+      "x": "center",
+      "position_y": 230,
+      "max_size": 98,
+      "min_size": 46,
+      "width_ratio": 0.82,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#0284C7@0.88",
+      "box_border_w": 14,
+      "animation": "slide_up",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.0,
+      "end": 4.0,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": null,
+      "name": "subtitle",
+      "text": "{subtitle}",
+      "font_file": "fonts/Inter-SemiBold.ttf",
+      "color": "0x38BDF8",
+      "stroke_color": "0x000000",
+      "stroke_width": 3,
+      "x": "center",
+      "position_y": 1400,
+      "max_size": 44,
+      "min_size": 28,
+      "width_ratio": 0.8,
+      "align": "center",
+      "case": "upper",
+      "box": true,
+      "box_color": "#0F172A@0.85",
+      "box_border_w": 14,
+      "animation": "fade_in",
+      "shadow_color": "black@0.85",
+      "shadow_x": 3,
+      "shadow_y": 4,
+      "start": 0.8,
+      "end": null,
+      "start_from_end": null,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "graphics": [
+    {
+      "id": "gfx_verified",
+      "name": "Creator Pick",
+      "asset_path": "builtin:verified_tag",
+      "x": 770,
+      "y": 145,
+      "width": 240,
+      "opacity": 0.95,
+      "start_time": 0.0,
+      "end_time": 25.0,
+      "animation": "fade_in",
+      "visible": true
+    }
+  ],
+  "motion": {
+    "type": "macro_focus",
+    "intensity": 1.0,
+    "smooth": true
+  },
+  "color_grade": {
+    "contrast": 1.12,
+    "saturation": 1.12,
+    "brightness": 0.01,
+    "gamma": 0.98,
+    "sharpness": 1.15,
+    "vignette": false,
+    "grain": 0.0,
+    "warmth": -0.06,
+    "custom_vf": null,
+    "custom_af": null
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "fade_out_sec": 1.2,
+    "ducking": false,
+    "normalize": true
+  },
+  "music_selection": {
+    "mode": "any",
+    "track_id": null,
+    "bpm_range": null,
+    "tags": [],
+    "safe_only": false,
+    "auto_sync_beat": true
+  }
+}
